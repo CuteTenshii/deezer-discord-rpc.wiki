@@ -1,8 +1,8 @@
 If you have problems with Deezer Discord RPC, this page might help you.
 
-## I can't login with my Google account
+<!--## I can't login with my Google account
 
-The fix is unknown at this time, try setting a password for your Deezer account and logging in with it.
+The fix is unknown at this time, try setting a password for your Deezer account and logging in with it.-->
 
 ## Nothing appears on my profile
 
