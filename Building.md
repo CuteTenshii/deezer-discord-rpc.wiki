@@ -1,7 +1,1 @@
-Install dependencies and run:
-
-```bash
-yarn build <platform>
-```
-
-Platforms usable are `windows`, `linux` and `mac`.
+To build the app you simply need to run the command `yarn build`. You can change the [`bin/build.js`](https://github.com/JustYuuto/deezer-discord-rpc/blob/master/bin/build.js) file to your needs if necessary.
