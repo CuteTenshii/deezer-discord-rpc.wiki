@@ -7,6 +7,7 @@ If you have problems with Deezer Discord RPC, this page might help you.
 
 * Try restarting your Discord client via the tray icon ("Quit", then relaunch it)
 * Try restarting Deezer Discord RPC too
+* If you have others Discord client opened, close them and retry using the program
 * Try disabling Windows battery saver
 * Disable any firewall that might be blocking Discord IPC
 * Check that your Discord settings aren't blocking the RPC to show:
