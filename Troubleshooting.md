@@ -3,7 +3,7 @@ If you have problems with Deezer Discord RPC, this page might help you.
 ## Nothing appears on my profile
 
 > [!WARNING]
-> **It does only work on Discord PC client.** Do not use Discord on web and expect the RPC to show.
+> **It does only work on Discord PC clients.** Do not use Discord on the web and expect the RPC to show.
 
 * Try restarting your Discord client via the tray icon ("Quit", then relaunch it)
 * Try restarting Deezer Discord RPC too
