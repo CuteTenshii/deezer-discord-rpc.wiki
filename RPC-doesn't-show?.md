@@ -11,7 +11,10 @@
 * Disable any firewall that might be blocking the Discord IPC bridge
 * Check that your Discord settings aren't blocking the RPC to show:
   * Open Discord > Settings
-  * Scroll down to "Activity Privacy"<br>
+  * Scroll down to "Activity Privacy"
+    
+    ![image](https://github.com/user-attachments/assets/71c98fda-18d6-4ba3-accf-daac093b3474)
+    <br>
     Note: this option may not be available on 3rd-parties clients like Vesktop.
   * Check the "Display current activity as a status message" option
   
