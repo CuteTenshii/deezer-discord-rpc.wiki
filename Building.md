@@ -5,4 +5,4 @@ To build the app you simply need to run the command `yarn build`. You can change
 
 ## Fedora (RPM)
 
-On macOS you need to install the package `rpm`. Install it with `brew install rpm`.
+On macOS, you'll need to install the package `rpm`. Install it with `brew install rpm`.
