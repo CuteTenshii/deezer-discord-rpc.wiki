@@ -7,15 +7,14 @@
 * Try restarting Deezer Discord RPC too
 * If you have other Discord clients opened, close them and retry using the program.
   The RPC may have shown on your other opened clients, if any.
-* If you're using Windows, try disabling Windows battery saver
 * Disable any firewall that might be blocking the Discord IPC bridge
 * Check that your Discord settings aren't blocking the RPC to show:
   * Open Discord > Settings
   * Scroll down to "Activity Privacy"
-    
-    ![image](https://github.com/user-attachments/assets/71c98fda-18d6-4ba3-accf-daac093b3474)
-    <br>
-    Note: this option may not be available on 3rd-parties clients like Vesktop.
-  * Check the "Display current activity as a status message" option
-  
-    ![image](https://github.com/JustYuuto/deezer-discord-rpc/assets/55290516/21919237-fb2c-41e0-8fb9-e0e42cc3b55a)
+    <br><img width="225" height="118" alt="image" src="https://github.com/user-attachments/assets/ab7d8a79-8b72-421e-8321-a995f6095d9d" />
+  * Check the "Share my activity" option
+    <img width="718" height="138" alt="image" src="https://github.com/user-attachments/assets/c6688629-54fd-4b3e-a715-b9ade6e3094b" />
+
+## Windows
+
+* Try disabling Windows battery saver
